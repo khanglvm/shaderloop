@@ -6,6 +6,16 @@ Four loops are free under the MIT license. The full set of 12, with 4K masters a
 
 Gallery and overlay previewer: <https://khanglvm.github.io/shaderloop/>
 
+## Install via shadcn CLI
+
+Install the zero-dependency `ShaderLoop` component or the pre-wired `ShaderLoopHero` block directly into any shadcn/ui + Tailwind project:
+
+```bash
+npx shadcn@latest add https://khanglvm.github.io/shaderloop/r/shaderloop.json
+# or install the full hero block pre-wired to the 4 MIT starter loops:
+npx shadcn@latest add https://khanglvm.github.io/shaderloop/r/shaderloop-hero.json
+```
+
 ## Use a loop in React or Next.js
 
 1. Copy [`component/ShaderLoop.tsx`](component/ShaderLoop.tsx) into your project. It has no dependencies and works with React 18 and 19.
