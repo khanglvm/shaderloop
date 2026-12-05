@@ -1,0 +1,31 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "shaderloop",
+  "homepage": "https://khanglvm.github.io/shaderloop/",
+  "items": [
+    {
+      "name": "shader-loop",
+      "type": "registry:component",
+      "title": "ShaderLoop",
+      "description": "Zero-dependency React 18/19 looping hero video background component with instant WebP poster, WCAG scrim, prefers-reduced-motion support, and IntersectionObserver auto-pause.",
+      "files": [
+        {
+          "path": "components/ui/shader-loop.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "shader-loop-hero",
+      "type": "registry:block",
+      "title": "ShaderLoop Hero",
+      "description": "Drop-in shadcn/Tailwind hero section powered by ShaderLoop with 4 MIT-licensed starter GPU loops ready out of the box.",
+      "files": [
+        {
+          "path": "components/blocks/shader-loop-hero.tsx",
+          "type": "registry:block"
+        }
+      ]
+    }
+  ]
+}
