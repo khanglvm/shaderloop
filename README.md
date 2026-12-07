@@ -2,7 +2,7 @@
 
 ShaderLoop is a set of looping hero backgrounds for websites, plus a small React component that plays them. Every loop is a procedural shader rendered on a GPU, and each one returns to its first frame exactly, so the restart never shows.
 
-Four loops are free under the MIT license. The full set of 12, with 4K masters and a commercial license, is the ShaderLoop Pro pack ($29 on [Whop](https://whop.com/khang-le/shaderloop-pro-12-4k-animated-backgrounds-react-kit/)). Or pair ShaderLoop Pro with [SonicLaunch Pro](https://khanglvm.github.io/soniclaunch/) (Web Audio UI SFX engine + 12 mastered launch tracks) in the [DevCraft Studio Bundle ($45 one-time, save $13)](https://whop.com/khang-le/devcraft-studio-bundle-soniclaunch-pro-shaderloop-pro/).
+Four loops are free under the MIT license ([download the $0 MIT Starter ZIP on Whop](https://whop.com/khang-le/shaderloop-free-starter-4-loop-exact-1080p-hero-backgrounds-mit/) or use the `starter/` folder). The full set of 12, with 4K masters and a commercial license, is the ShaderLoop Pro pack ($29 on [Whop](https://whop.com/khang-le/shaderloop-pro-12-4k-animated-backgrounds-react-kit/)). Or pair ShaderLoop Pro with [SonicLaunch Pro](https://khanglvm.github.io/soniclaunch/) (Web Audio UI SFX engine + 12 mastered launch tracks) in the [DevCraft Studio Bundle ($45 one-time, save $13)](https://whop.com/khang-le/devcraft-studio-bundle-soniclaunch-pro-shaderloop-pro/).
 
 Gallery and overlay previewer: <https://khanglvm.github.io/shaderloop/>
 
